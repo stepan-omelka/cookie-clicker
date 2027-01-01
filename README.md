@@ -1,6 +1,6 @@
 # Cookie Clicker
 
-**Live:** https://cookie-clicker-he2s.onrender.com (free tier, so the first request after a pause can take about a minute)
+The game is not online: its Render service is suspended, because the free hours go to another app. [Run it locally](#running-locally).
 
 Small full-stack game: PostgreSQL, Spring Boot and Angular.
 
